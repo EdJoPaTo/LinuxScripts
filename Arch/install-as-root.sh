@@ -178,6 +178,7 @@ DEPS=(
 	crun
 	dart-sass
 	dbus-broker-units
+	dosfstools
 	fprintd
 	gnome-control-center
 	gnome-keyring
