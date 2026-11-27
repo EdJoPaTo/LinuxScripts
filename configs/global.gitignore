@@ -1,3 +1,4 @@
+*.tar.zst
 *~
 .DS_Store
 .vscode
