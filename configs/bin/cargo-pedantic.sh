@@ -3,7 +3,8 @@
 # simple use: cargo pedantic
 # complex use: cargo +nightly pedantic --all-features --fix --allow-staged
 
-# clippy lints: https://rust-lang.github.io/rust-clippy/stable/index.html
+# cargo lints: https://doc.rust-lang.org/stable/cargo/reference/lints.html
+# clippy lints: https://clippy.rust-lang.org/stable/index.html
 # rustc lints: https://doc.rust-lang.org/rustc/lints/listing/allowed-by-default.html
 # rustdoc lints: https://doc.rust-lang.org/rustdoc/lints.html
 
