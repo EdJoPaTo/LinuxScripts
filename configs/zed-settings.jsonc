@@ -11,15 +11,19 @@
   "autosave": "on_focus_change",
   "buffer_font_size": 14,
   "cli_default_open_behavior": "new_window",
+  "collaboration_panel": { "button": false },
+  "debugger": { "button": false },
   "disable_ai": true,
   "edit_predictions": { "provider": "none" },
   "inlay_hints": { "enabled": true },
   "max_tabs": 6,
   "project_panel": { "dock": "left" },
+  "restore_on_startup": "launchpad",
   "soft_wrap": "editor_width",
   "wrap_guides": [80, 100, 120, 160],
   "file_types": {
-    "YAML": ["*.ksy"]
+    "ini": ["ansible.cfg"],
+    "YAML": ["*.ksy", ".ansible-lint"]
   },
   "languages": {
     "TOML": {
